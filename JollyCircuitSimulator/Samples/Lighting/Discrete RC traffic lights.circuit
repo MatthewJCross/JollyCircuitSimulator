@@ -1,0 +1,1356 @@
+{
+  "Parts": [
+    {
+      "Name": "V1",
+      "Kind": "DC voltage",
+      "A": {
+        "X": 60,
+        "Y": 160
+      },
+      "B": {
+        "X": 60,
+        "Y": 240
+      },
+      "Value": 9,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "G1",
+      "Kind": "Ground",
+      "A": {
+        "X": 60,
+        "Y": 440
+      },
+      "B": {
+        "X": 60,
+        "Y": 440
+      },
+      "Value": 0,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R1",
+      "Kind": "Resistor",
+      "A": {
+        "X": 240,
+        "Y": 100
+      },
+      "B": {
+        "X": 240,
+        "Y": 180
+      },
+      "Value": 47000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R2",
+      "Kind": "Resistor",
+      "A": {
+        "X": 320,
+        "Y": 100
+      },
+      "B": {
+        "X": 320,
+        "Y": 180
+      },
+      "Value": 4700,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R3",
+      "Kind": "Resistor",
+      "A": {
+        "X": 400,
+        "Y": 100
+      },
+      "B": {
+        "X": 400,
+        "Y": 180
+      },
+      "Value": 1000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "T1",
+      "Kind": "NPN",
+      "A": {
+        "X": 320,
+        "Y": 280
+      },
+      "B": {
+        "X": 320,
+        "Y": 360
+      },
+      "Value": 100,
+      "C": {
+        "X": 280,
+        "Y": 320
+      },
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "D1",
+      "Kind": "Diode",
+      "A": {
+        "X": 380,
+        "Y": 240
+      },
+      "B": {
+        "X": 340,
+        "Y": 240
+      },
+      "Value": 0.7,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "LED1",
+      "Kind": "LED",
+      "A": {
+        "X": 400,
+        "Y": 300
+      },
+      "B": {
+        "X": 400,
+        "Y": 380
+      },
+      "Value": 2,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5,
+      "LedColor": "Red"
+    },
+    {
+      "Name": "C1",
+      "Kind": "Capacitor",
+      "A": {
+        "X": 140,
+        "Y": 320
+      },
+      "B": {
+        "X": 200,
+        "Y": 320
+      },
+      "Value": 0.00033,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5,
+      "InitialVoltage": 0.8
+    },
+    {
+      "Name": "R4",
+      "Kind": "Resistor",
+      "A": {
+        "X": 560,
+        "Y": 100
+      },
+      "B": {
+        "X": 560,
+        "Y": 180
+      },
+      "Value": 48000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R5",
+      "Kind": "Resistor",
+      "A": {
+        "X": 640,
+        "Y": 100
+      },
+      "B": {
+        "X": 640,
+        "Y": 180
+      },
+      "Value": 4700,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R6",
+      "Kind": "Resistor",
+      "A": {
+        "X": 720,
+        "Y": 100
+      },
+      "B": {
+        "X": 720,
+        "Y": 180
+      },
+      "Value": 1000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "T2",
+      "Kind": "NPN",
+      "A": {
+        "X": 640,
+        "Y": 280
+      },
+      "B": {
+        "X": 640,
+        "Y": 360
+      },
+      "Value": 100,
+      "C": {
+        "X": 600,
+        "Y": 320
+      },
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "D2",
+      "Kind": "Diode",
+      "A": {
+        "X": 700,
+        "Y": 240
+      },
+      "B": {
+        "X": 660,
+        "Y": 240
+      },
+      "Value": 0.7,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "LED2",
+      "Kind": "LED",
+      "A": {
+        "X": 720,
+        "Y": 300
+      },
+      "B": {
+        "X": 720,
+        "Y": 380
+      },
+      "Value": 2,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5,
+      "LedColor": "Green"
+    },
+    {
+      "Name": "C2",
+      "Kind": "Capacitor",
+      "A": {
+        "X": 460,
+        "Y": 320
+      },
+      "B": {
+        "X": 520,
+        "Y": 320
+      },
+      "Value": 0.00033,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5,
+      "InitialVoltage": 0
+    },
+    {
+      "Name": "R7",
+      "Kind": "Resistor",
+      "A": {
+        "X": 880,
+        "Y": 100
+      },
+      "B": {
+        "X": 880,
+        "Y": 180
+      },
+      "Value": 47000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R8",
+      "Kind": "Resistor",
+      "A": {
+        "X": 960,
+        "Y": 100
+      },
+      "B": {
+        "X": 960,
+        "Y": 180
+      },
+      "Value": 4700,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "R9",
+      "Kind": "Resistor",
+      "A": {
+        "X": 1040,
+        "Y": 100
+      },
+      "B": {
+        "X": 1040,
+        "Y": 180
+      },
+      "Value": 1000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "T3",
+      "Kind": "NPN",
+      "A": {
+        "X": 960,
+        "Y": 280
+      },
+      "B": {
+        "X": 960,
+        "Y": 360
+      },
+      "Value": 100,
+      "C": {
+        "X": 920,
+        "Y": 320
+      },
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "D3",
+      "Kind": "Diode",
+      "A": {
+        "X": 1020,
+        "Y": 240
+      },
+      "B": {
+        "X": 980,
+        "Y": 240
+      },
+      "Value": 0.7,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5
+    },
+    {
+      "Name": "LED3",
+      "Kind": "LED",
+      "A": {
+        "X": 1040,
+        "Y": 300
+      },
+      "B": {
+        "X": 1040,
+        "Y": 380
+      },
+      "Value": 2,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5,
+      "LedColor": "Yellow"
+    },
+    {
+      "Name": "C3",
+      "Kind": "Capacitor",
+      "A": {
+        "X": 780,
+        "Y": 320
+      },
+      "B": {
+        "X": 840,
+        "Y": 320
+      },
+      "Value": 0.0001,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1,
+      "Mirrored": false,
+      "GroundAngle": 0,
+      "AudioPath": null,
+      "Wiper": 0.5,
+      "InitialVoltage": 0
+    }
+  ],
+  "Wires": [
+    {
+      "A": {
+        "X": 60,
+        "Y": 160
+      },
+      "B": {
+        "X": 60,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 60,
+        "Y": 60
+      },
+      "B": {
+        "X": 240,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 60,
+        "Y": 240
+      },
+      "B": {
+        "X": 60,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 60,
+        "Y": 440
+      },
+      "B": {
+        "X": 240,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 240,
+        "Y": 60
+      },
+      "B": {
+        "X": 320,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 60
+      },
+      "B": {
+        "X": 400,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 240,
+        "Y": 60
+      },
+      "B": {
+        "X": 240,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 60
+      },
+      "B": {
+        "X": 320,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 400,
+        "Y": 60
+      },
+      "B": {
+        "X": 400,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 240,
+        "Y": 180
+      },
+      "B": {
+        "X": 240,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 240,
+        "Y": 320
+      },
+      "B": {
+        "X": 280,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 200,
+        "Y": 320
+      },
+      "B": {
+        "X": 240,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 180
+      },
+      "B": {
+        "X": 320,
+        "Y": 200
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 200
+      },
+      "B": {
+        "X": 320,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 240
+      },
+      "B": {
+        "X": 320,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 240
+      },
+      "B": {
+        "X": 340,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 400,
+        "Y": 180
+      },
+      "B": {
+        "X": 400,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 400,
+        "Y": 240
+      },
+      "B": {
+        "X": 400,
+        "Y": 300
+      }
+    },
+    {
+      "A": {
+        "X": 380,
+        "Y": 240
+      },
+      "B": {
+        "X": 400,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 360
+      },
+      "B": {
+        "X": 320,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 400,
+        "Y": 380
+      },
+      "B": {
+        "X": 400,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 240,
+        "Y": 440
+      },
+      "B": {
+        "X": 320,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 440
+      },
+      "B": {
+        "X": 400,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 400,
+        "Y": 60
+      },
+      "B": {
+        "X": 560,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 400,
+        "Y": 440
+      },
+      "B": {
+        "X": 560,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 320,
+        "Y": 200
+      },
+      "B": {
+        "X": 440,
+        "Y": 200
+      }
+    },
+    {
+      "A": {
+        "X": 440,
+        "Y": 200
+      },
+      "B": {
+        "X": 440,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 440,
+        "Y": 320
+      },
+      "B": {
+        "X": 460,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 560,
+        "Y": 60
+      },
+      "B": {
+        "X": 640,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 60
+      },
+      "B": {
+        "X": 720,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 560,
+        "Y": 60
+      },
+      "B": {
+        "X": 560,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 60
+      },
+      "B": {
+        "X": 640,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 720,
+        "Y": 60
+      },
+      "B": {
+        "X": 720,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 560,
+        "Y": 180
+      },
+      "B": {
+        "X": 560,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 560,
+        "Y": 320
+      },
+      "B": {
+        "X": 600,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 520,
+        "Y": 320
+      },
+      "B": {
+        "X": 560,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 180
+      },
+      "B": {
+        "X": 640,
+        "Y": 200
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 200
+      },
+      "B": {
+        "X": 640,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 240
+      },
+      "B": {
+        "X": 640,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 240
+      },
+      "B": {
+        "X": 660,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 720,
+        "Y": 180
+      },
+      "B": {
+        "X": 720,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 720,
+        "Y": 240
+      },
+      "B": {
+        "X": 720,
+        "Y": 300
+      }
+    },
+    {
+      "A": {
+        "X": 700,
+        "Y": 240
+      },
+      "B": {
+        "X": 720,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 360
+      },
+      "B": {
+        "X": 640,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 720,
+        "Y": 380
+      },
+      "B": {
+        "X": 720,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 560,
+        "Y": 440
+      },
+      "B": {
+        "X": 640,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 440
+      },
+      "B": {
+        "X": 720,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 720,
+        "Y": 60
+      },
+      "B": {
+        "X": 880,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 720,
+        "Y": 440
+      },
+      "B": {
+        "X": 880,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 200
+      },
+      "B": {
+        "X": 760,
+        "Y": 200
+      }
+    },
+    {
+      "A": {
+        "X": 760,
+        "Y": 200
+      },
+      "B": {
+        "X": 760,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 760,
+        "Y": 320
+      },
+      "B": {
+        "X": 780,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 880,
+        "Y": 60
+      },
+      "B": {
+        "X": 960,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 60
+      },
+      "B": {
+        "X": 1040,
+        "Y": 60
+      }
+    },
+    {
+      "A": {
+        "X": 880,
+        "Y": 60
+      },
+      "B": {
+        "X": 880,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 60
+      },
+      "B": {
+        "X": 960,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 1040,
+        "Y": 60
+      },
+      "B": {
+        "X": 1040,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 880,
+        "Y": 180
+      },
+      "B": {
+        "X": 880,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 880,
+        "Y": 320
+      },
+      "B": {
+        "X": 920,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 840,
+        "Y": 320
+      },
+      "B": {
+        "X": 880,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 180
+      },
+      "B": {
+        "X": 960,
+        "Y": 200
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 200
+      },
+      "B": {
+        "X": 960,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 240
+      },
+      "B": {
+        "X": 960,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 240
+      },
+      "B": {
+        "X": 980,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 1040,
+        "Y": 180
+      },
+      "B": {
+        "X": 1040,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 1040,
+        "Y": 240
+      },
+      "B": {
+        "X": 1040,
+        "Y": 300
+      }
+    },
+    {
+      "A": {
+        "X": 1020,
+        "Y": 240
+      },
+      "B": {
+        "X": 1040,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 360
+      },
+      "B": {
+        "X": 960,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 1040,
+        "Y": 380
+      },
+      "B": {
+        "X": 1040,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 880,
+        "Y": 440
+      },
+      "B": {
+        "X": 960,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 440
+      },
+      "B": {
+        "X": 1040,
+        "Y": 440
+      }
+    },
+    {
+      "A": {
+        "X": 960,
+        "Y": 200
+      },
+      "B": {
+        "X": 1100,
+        "Y": 200
+      }
+    },
+    {
+      "A": {
+        "X": 1100,
+        "Y": 200
+      },
+      "B": {
+        "X": 1100,
+        "Y": 480
+      }
+    },
+    {
+      "A": {
+        "X": 1100,
+        "Y": 480
+      },
+      "B": {
+        "X": 100,
+        "Y": 480
+      }
+    },
+    {
+      "A": {
+        "X": 100,
+        "Y": 480
+      },
+      "B": {
+        "X": 100,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 100,
+        "Y": 320
+      },
+      "B": {
+        "X": 140,
+        "Y": 320
+      }
+    }
+  ]
+}

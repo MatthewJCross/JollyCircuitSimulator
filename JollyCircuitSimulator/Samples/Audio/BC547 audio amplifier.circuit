@@ -1,0 +1,440 @@
+{
+  "Parts": [
+    {
+      "Name": "V1",
+      "Kind": "DC voltage",
+      "A": {
+        "X": 100,
+        "Y": 180
+      },
+      "B": {
+        "X": 100,
+        "Y": 240
+      },
+      "Value": 5,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "R3",
+      "Kind": "Resistor",
+      "A": {
+        "X": 340,
+        "Y": 100
+      },
+      "B": {
+        "X": 340,
+        "Y": 200
+      },
+      "Value": 2200,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "R4",
+      "Kind": "Resistor",
+      "A": {
+        "X": 340,
+        "Y": 320
+      },
+      "B": {
+        "X": 340,
+        "Y": 420
+      },
+      "Value": 1000,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "R1",
+      "Kind": "Resistor",
+      "A": {
+        "X": 500,
+        "Y": 100
+      },
+      "B": {
+        "X": 500,
+        "Y": 200
+      },
+      "Value": 100,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "R2",
+      "Kind": "Resistor",
+      "A": {
+        "X": 500,
+        "Y": 320
+      },
+      "B": {
+        "X": 500,
+        "Y": 420
+      },
+      "Value": 10,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "Q1",
+      "Kind": "NPN",
+      "A": {
+        "X": 500,
+        "Y": 240
+      },
+      "B": {
+        "X": 500,
+        "Y": 320
+      },
+      "Value": 100,
+      "C": {
+        "X": 460,
+        "Y": 280
+      },
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "C1",
+      "Kind": "Capacitor",
+      "A": {
+        "X": 560,
+        "Y": 220
+      },
+      "B": {
+        "X": 640,
+        "Y": 220
+      },
+      "Value": 1e-05,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "C2",
+      "Kind": "Capacitor",
+      "A": {
+        "X": 240,
+        "Y": 280
+      },
+      "B": {
+        "X": 300,
+        "Y": 280
+      },
+      "Value": 1e-05,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "AI1",
+      "Kind": "Audio input",
+      "A": {
+        "X": 180,
+        "Y": 280
+      },
+      "B": {
+        "X": 180,
+        "Y": 360
+      },
+      "Value": 0.02,
+      "C": null,
+      "Frequency": 1000,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "SP1",
+      "Kind": "Speaker",
+      "A": {
+        "X": 700,
+        "Y": 260
+      },
+      "B": {
+        "X": 700,
+        "Y": 340
+      },
+      "Value": 8,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    },
+    {
+      "Name": "G1",
+      "Kind": "Ground",
+      "A": {
+        "X": 340,
+        "Y": 420
+      },
+      "B": {
+        "X": 340,
+        "Y": 420
+      },
+      "Value": 0,
+      "C": null,
+      "Frequency": 50,
+      "Offset": 0,
+      "Waveform": "Sine",
+      "CurrentLimit": 3,
+      "Sensitivity": 88,
+      "RatedPower": 20,
+      "Distance": 1
+    }
+  ],
+  "Wires": [
+    {
+      "A": {
+        "X": 100,
+        "Y": 100
+      },
+      "B": {
+        "X": 340,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 340,
+        "Y": 100
+      },
+      "B": {
+        "X": 500,
+        "Y": 100
+      }
+    },
+    {
+      "A": {
+        "X": 340,
+        "Y": 200
+      },
+      "B": {
+        "X": 340,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 340,
+        "Y": 280
+      },
+      "B": {
+        "X": 340,
+        "Y": 320
+      }
+    },
+    {
+      "A": {
+        "X": 500,
+        "Y": 200
+      },
+      "B": {
+        "X": 500,
+        "Y": 220
+      }
+    },
+    {
+      "A": {
+        "X": 500,
+        "Y": 220
+      },
+      "B": {
+        "X": 500,
+        "Y": 240
+      }
+    },
+    {
+      "A": {
+        "X": 500,
+        "Y": 220
+      },
+      "B": {
+        "X": 560,
+        "Y": 220
+      }
+    },
+    {
+      "A": {
+        "X": 640,
+        "Y": 220
+      },
+      "B": {
+        "X": 700,
+        "Y": 220
+      }
+    },
+    {
+      "A": {
+        "X": 700,
+        "Y": 220
+      },
+      "B": {
+        "X": 700,
+        "Y": 260
+      }
+    },
+    {
+      "A": {
+        "X": 180,
+        "Y": 280
+      },
+      "B": {
+        "X": 240,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 300,
+        "Y": 280
+      },
+      "B": {
+        "X": 340,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 340,
+        "Y": 280
+      },
+      "B": {
+        "X": 460,
+        "Y": 280
+      }
+    },
+    {
+      "A": {
+        "X": 180,
+        "Y": 360
+      },
+      "B": {
+        "X": 180,
+        "Y": 420
+      }
+    },
+    {
+      "A": {
+        "X": 180,
+        "Y": 420
+      },
+      "B": {
+        "X": 340,
+        "Y": 420
+      }
+    },
+    {
+      "A": {
+        "X": 340,
+        "Y": 420
+      },
+      "B": {
+        "X": 500,
+        "Y": 420
+      }
+    },
+    {
+      "A": {
+        "X": 500,
+        "Y": 420
+      },
+      "B": {
+        "X": 700,
+        "Y": 420
+      }
+    },
+    {
+      "A": {
+        "X": 700,
+        "Y": 420
+      },
+      "B": {
+        "X": 700,
+        "Y": 340
+      }
+    },
+    {
+      "A": {
+        "X": 100,
+        "Y": 100
+      },
+      "B": {
+        "X": 100,
+        "Y": 180
+      }
+    },
+    {
+      "A": {
+        "X": 100,
+        "Y": 240
+      },
+      "B": {
+        "X": 100,
+        "Y": 420
+      }
+    },
+    {
+      "A": {
+        "X": 100,
+        "Y": 420
+      },
+      "B": {
+        "X": 180,
+        "Y": 420
+      }
+    }
+  ]
+}
